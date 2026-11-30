@@ -9374,6 +9374,11 @@
       "first_seen": "2026-11-30T10:20+00:00",
       "area": "Stoke Newington",
       "pcm": 2200
+    },
+    "95497110": {
+      "first_seen": "2026-11-30T11:01+00:00",
+      "area": "Stoke Newington",
+      "pcm": 2500
     }
   },
   "seeded_areas": [
@@ -9386,8 +9391,8 @@
     "Leyton"
   ],
   "day": {
-    "checks": 11,
-    "sent": 6,
+    "checks": 12,
+    "sent": 7,
     "skipped": 0
   },
   "last_summary": "2026-11-30"
