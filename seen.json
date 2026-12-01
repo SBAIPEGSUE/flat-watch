@@ -9674,6 +9674,16 @@
       "first_seen": "2026-12-01T16:20+00:00",
       "area": "Bow",
       "pcm": 2150
+    },
+    "96024390": {
+      "first_seen": "2026-12-01T16:40+00:00",
+      "area": "Bow",
+      "pcm": 2100
+    },
+    "96024210": {
+      "first_seen": "2026-12-01T16:40+00:00",
+      "area": "Bow",
+      "pcm": 2000
     }
   },
   "seeded_areas": [
@@ -9686,9 +9696,9 @@
     "Leyton"
   ],
   "day": {
-    "checks": 45,
-    "sent": 22,
-    "skipped": 4
+    "checks": 46,
+    "sent": 23,
+    "skipped": 5
   },
   "last_summary": "2026-12-01"
 }
