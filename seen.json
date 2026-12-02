@@ -9740,10 +9740,6 @@
     "Leytonstone",
     "Leyton"
   ],
-  "day": {
-    "checks": 107,
-    "sent": 28,
-    "skipped": 9
-  },
-  "last_summary": "2026-12-01"
+  "day": {},
+  "last_summary": "2026-12-02"
 }
