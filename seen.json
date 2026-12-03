@@ -10029,6 +10029,16 @@
       "first_seen": "2026-12-03T14:11+00:00",
       "area": "Walthamstow",
       "pcm": 3505
+    },
+    "96120957": {
+      "first_seen": "2026-12-03T14:30+00:00",
+      "area": "Stoke Newington",
+      "pcm": 2300
+    },
+    "96121080": {
+      "first_seen": "2026-12-03T14:31+00:00",
+      "area": "Bethnal Green",
+      "pcm": 1850
     }
   },
   "seeded_areas": [
@@ -10041,8 +10051,8 @@
     "Leyton"
   ],
   "day": {
-    "checks": 32,
-    "sent": 12,
+    "checks": 33,
+    "sent": 14,
     "skipped": 8
   },
   "last_summary": "2026-12-03"
