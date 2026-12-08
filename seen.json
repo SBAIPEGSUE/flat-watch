@@ -10654,6 +10654,11 @@
       "first_seen": "2026-12-08T11:41+00:00",
       "area": "Bow",
       "pcm": 2450
+    },
+    "96245520": {
+      "first_seen": "2026-12-08T11:51+00:00",
+      "area": "Stoke Newington",
+      "pcm": 2100
     }
   },
   "seeded_areas": [
@@ -10666,9 +10671,9 @@
     "Leyton"
   ],
   "day": {
-    "checks": 16,
+    "checks": 17,
     "sent": 5,
-    "skipped": 3
+    "skipped": 4
   },
   "last_summary": "2026-12-08"
 }
