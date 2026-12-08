@@ -10744,6 +10744,11 @@
       "first_seen": "2026-12-08T17:51+00:00",
       "area": "Bow",
       "pcm": 2600
+    },
+    "96277056": {
+      "first_seen": "2026-12-08T22:20+00:00",
+      "area": "Bethnal Green",
+      "pcm": 2500
     }
   },
   "seeded_areas": [
@@ -10756,8 +10761,8 @@
     "Leyton"
   ],
   "day": {
-    "checks": 80,
-    "sent": 17,
+    "checks": 81,
+    "sent": 18,
     "skipped": 9
   },
   "last_summary": "2026-12-08"
