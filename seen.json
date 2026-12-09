@@ -10770,10 +10770,6 @@
     "Leytonstone",
     "Leyton"
   ],
-  "day": {
-    "checks": 108,
-    "sent": 19,
-    "skipped": 10
-  },
-  "last_summary": "2026-12-08"
+  "day": {},
+  "last_summary": "2026-12-09"
 }
