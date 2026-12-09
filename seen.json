@@ -10839,6 +10839,31 @@
       "first_seen": "2026-12-09T14:50+00:00",
       "area": "Stoke Newington",
       "pcm": 1900
+    },
+    "96303372": {
+      "first_seen": "2026-12-09T14:58+00:00",
+      "area": "Walthamstow",
+      "pcm": 2400
+    },
+    "96303258": {
+      "first_seen": "2026-12-09T14:58+00:00",
+      "area": "Walthamstow",
+      "pcm": 2300
+    },
+    "96303111": {
+      "first_seen": "2026-12-09T14:58+00:00",
+      "area": "Walthamstow",
+      "pcm": 2450
+    },
+    "96302649": {
+      "first_seen": "2026-12-09T14:58+00:00",
+      "area": "Walthamstow",
+      "pcm": 1960
+    },
+    "96303681": {
+      "first_seen": "2026-12-09T14:58+00:00",
+      "area": "Walthamstow",
+      "pcm": 2990
     }
   },
   "seeded_areas": [
@@ -10851,9 +10876,9 @@
     "Leyton"
   ],
   "day": {
-    "checks": 35,
+    "checks": 36,
     "sent": 7,
-    "skipped": 9
+    "skipped": 14
   },
   "last_summary": "2026-12-09"
 }
