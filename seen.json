@@ -11084,6 +11084,11 @@
       "first_seen": "2026-12-10T17:00+00:00",
       "area": "Stoke Newington",
       "pcm": 1900
+    },
+    "96344805": {
+      "first_seen": "2026-12-10T17:20+00:00",
+      "area": "Bethnal Green",
+      "pcm": 2500
     }
   },
   "seeded_areas": [
@@ -11096,9 +11101,9 @@
     "Leyton"
   ],
   "day": {
-    "checks": 49,
+    "checks": 50,
     "sent": 17,
-    "skipped": 13
+    "skipped": 14
   },
   "last_summary": "2026-12-10"
 }
