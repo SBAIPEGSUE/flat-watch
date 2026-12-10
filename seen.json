@@ -11014,6 +11014,36 @@
       "first_seen": "2026-12-10T14:01+00:00",
       "area": "Bow",
       "pcm": 2050
+    },
+    "96335301": {
+      "first_seen": "2026-12-10T14:10+00:00",
+      "area": "Walthamstow",
+      "pcm": 2240
+    },
+    "96335298": {
+      "first_seen": "2026-12-10T14:10+00:00",
+      "area": "Walthamstow",
+      "pcm": 2095
+    },
+    "96335295": {
+      "first_seen": "2026-12-10T14:10+00:00",
+      "area": "Walthamstow",
+      "pcm": 2210
+    },
+    "96335289": {
+      "first_seen": "2026-12-10T14:10+00:00",
+      "area": "Walthamstow",
+      "pcm": 2500
+    },
+    "96335274": {
+      "first_seen": "2026-12-10T14:10+00:00",
+      "area": "Walthamstow",
+      "pcm": 3429
+    },
+    "96335271": {
+      "first_seen": "2026-12-10T14:10+00:00",
+      "area": "Walthamstow",
+      "pcm": 3505
     }
   },
   "seeded_areas": [
@@ -11026,9 +11056,9 @@
     "Leyton"
   ],
   "day": {
-    "checks": 30,
-    "sent": 10,
-    "skipped": 6
+    "checks": 31,
+    "sent": 11,
+    "skipped": 11
   },
   "last_summary": "2026-12-10"
 }
