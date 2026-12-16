@@ -11869,6 +11869,11 @@
       "first_seen": "2026-12-16T15:50+00:00",
       "area": "Walthamstow",
       "pcm": 2450
+    },
+    "96532839": {
+      "first_seen": "2026-12-16T16:00+00:00",
+      "area": "Walthamstow",
+      "pcm": 2460
     }
   },
   "seeded_areas": [
@@ -11881,8 +11886,8 @@
     "Leyton"
   ],
   "day": {
-    "checks": 41,
-    "sent": 13,
+    "checks": 42,
+    "sent": 14,
     "skipped": 22
   },
   "last_summary": "2026-12-16"
