@@ -12074,6 +12074,11 @@
       "first_seen": "2026-12-18T11:21+00:00",
       "area": "Stoke Newington",
       "pcm": 2200
+    },
+    "96586371": {
+      "first_seen": "2026-12-18T12:21+00:00",
+      "area": "Walthamstow",
+      "pcm": 2450
     }
   },
   "seeded_areas": [
@@ -12086,9 +12091,9 @@
     "Leyton"
   ],
   "day": {
-    "checks": 20,
+    "checks": 21,
     "sent": 7,
-    "skipped": 0
+    "skipped": 1
   },
   "last_summary": "2026-12-18"
 }
