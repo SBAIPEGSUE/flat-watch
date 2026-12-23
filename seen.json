@@ -12534,6 +12534,11 @@
       "first_seen": "2026-12-23T11:00+00:00",
       "area": "Walthamstow",
       "pcm": 2170
+    },
+    "96684936": {
+      "first_seen": "2026-12-23T11:21+00:00",
+      "area": "Forest Gate",
+      "pcm": 2000
     }
   },
   "seeded_areas": [
@@ -12546,8 +12551,8 @@
     "Leyton"
   ],
   "day": {
-    "checks": 13,
-    "sent": 1,
+    "checks": 14,
+    "sent": 2,
     "skipped": 3
   },
   "last_summary": "2026-12-23"
