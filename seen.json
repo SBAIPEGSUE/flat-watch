@@ -12859,6 +12859,11 @@
       "first_seen": "2026-12-26T19:20+00:00",
       "area": "Bow",
       "pcm": 2130
+    },
+    "96794343": {
+      "first_seen": "2026-12-27T06:01+00:00",
+      "area": "Walthamstow",
+      "pcm": 2585
     }
   },
   "seeded_areas": [
@@ -12871,8 +12876,8 @@
     "Leyton"
   ],
   "day": {
-    "checks": 92,
-    "sent": 7,
+    "checks": 93,
+    "sent": 8,
     "skipped": 2
   },
   "last_summary": "2026-12-26"
