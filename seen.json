@@ -13219,6 +13219,11 @@
       "first_seen": "2026-12-30T19:10+00:00",
       "area": "Bethnal Green",
       "pcm": 2299
+    },
+    "96858093": {
+      "first_seen": "2026-12-30T21:50+00:00",
+      "area": "Walthamstow",
+      "pcm": 2180
     }
   },
   "seeded_areas": [
@@ -13231,9 +13236,9 @@
     "Leyton"
   ],
   "day": {
-    "checks": 75,
+    "checks": 76,
     "sent": 12,
-    "skipped": 9
+    "skipped": 10
   },
   "last_summary": "2026-12-30"
 }
