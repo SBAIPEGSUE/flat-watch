@@ -13231,11 +13231,9 @@
     "Leyton"
   ],
   "day": {
-    "checks": 72,
+    "checks": 73,
     "sent": 12,
     "skipped": 9
   },
-  "last_summary": "2026-12-30",
-  "blocked_level": 1,
-  "blocked_until": 1798666028.6910877
+  "last_summary": "2026-12-30"
 }
