@@ -13204,6 +13204,11 @@
       "first_seen": "2026-12-30T17:20+00:00",
       "area": "Forest Gate",
       "pcm": 2000
+    },
+    "96856647": {
+      "first_seen": "2026-12-30T17:30+00:00",
+      "area": "Forest Gate",
+      "pcm": 1995
     }
   },
   "seeded_areas": [
@@ -13216,8 +13221,8 @@
     "Leyton"
   ],
   "day": {
-    "checks": 50,
-    "sent": 9,
+    "checks": 51,
+    "sent": 10,
     "skipped": 9
   },
   "last_summary": "2026-12-30"
